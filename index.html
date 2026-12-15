@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[Your Name] - Personal Biodata & Portfolio</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --accent: #2563eb;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      text-align: center;
+      padding: 3rem 1.5rem;
+    }
+    header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid rgba(255, 255, 255, 0.85);
+      margin-bottom: 1rem;
+      background: #cbd5e1;
+    }
+    header h1 { font-size: 2rem; margin-bottom: 0.3rem; }
+    header p { font-size: 1.05rem; opacity: 0.9; }
+    nav {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 0.8rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 1rem;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--accent); text-decoration: underline; }
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+      display: grid;
+      gap: 1.75rem;
+    }
+    section {
+      background: var(--card);
+      padding: 1.75rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+    h2 {
+      color: var(--primary);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.1rem;
+      font-size: 1.35rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.65rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      width: 35%;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .edu-table th {
+      width: auto;
+      background: #f1f5f9;
+      color: var(--text);
+    }
+    ul.activities {
+      list-style: none;
+      display: grid;
+      gap: 0.9rem;
+    }
+    ul.activities li {
+      padding: 0.9rem 1rem;
+      background: #f8fafc;
+      border-left: 4px solid var(--accent);
+      border-radius: 4px;
+    }
+    ul.activities strong { color: var(--primary); display: block; }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .skill-tag {
+      background: #eff6ff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      padding: 0.35rem 0.85rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      th, td { display: block; width: 100%; }
+      th { padding-bottom: 0.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Profile Photo -->
+  <header>
+    <!-- Replace src with your photo filename (e.g., profile.jpg) placed in the same folder -->
+    <img src="https://via.placeholder.com/150" alt="Profile Photo of [Your Name]" />
+    <h1>[Your Full Name]</h1>
+    <p>[Student / Aspiring Software Developer / Your Tagline]</p>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#biodata">Biodata</a>
+    <a href="#education">Education</a>
+    <a href="#social">Social Activities</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <!-- Career Objective / About -->
+    <section id="about">
+      <h2>Career Objective & About Me</h2>
+      <p>
+        Enthusiastic and dedicated [Your Course/Degree] student passionate about technology, community service, and continuous learning. Seeking opportunities to apply analytical and problem-solving skills while contributing positively to society.
+      </p>
+    </section>
+
+    <!-- Complete Biodata Table -->
+    <section id="biodata">
+      <h2>Personal Biodata</h2>
+      <table>
+        <tr><th>Full Name</th><td>[Your Full Name]</td></tr>
+        <tr><th>Father's Name</th><td>[Father's Name]</td></tr>
+        <tr><th>Mother's Name</th><td>[Mother's Name]</td></tr>
+        <tr><th>Date of Birth</th><td>[DD Month YYYY]</td></tr>
+        <tr><th>Gender</th><td>[Male / Female / Other]</td></tr>
+        <tr><th>Nationality</th><td>[Indian]</td></tr>
+        <tr><th>Languages Known</th><td>[English, Hindi, Kannada]</td></tr>
+        <tr><th>Marital Status</th><td>[Single]</td></tr>
+        <tr><th>Hobbies & Interests</th><td>[Reading, Coding, Volunteering, Sports]</td></tr>
+        <tr><th>Permanent Address</th><td>[Door No., Street, City, State - PIN Code]</td></tr>
+      </table>
+    </section>
+
+    <!-- Educational Qualifications -->
+    <section id="education">
+      <h2>Educational Qualifications</h2>
+      <table class="edu-table">
+        <thead>
+          <tr>
+            <th>Qualification</th>
+            <th>Institution / Board</th>
+            <th>Year</th>
+            <th>Percentage / CGPA</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>[B.E. / B.Tech / B.Sc]</td>
+            <td>[Your College / University Name]</td>
+            <td>[2023 – Present]</td>
+            <td>[8.5 CGPA]</td>
+          </tr>
+          <tr>
+            <td>Class XII (PUC / Higher Secondary)</td>
+            <td>[Your PU College / School Name]</td>
+            <td>[2023]</td>
+            <td>[90%]</td>
+          </tr>
+          <tr>
+            <td>Class X (SSLC / CBSE / ICSE)</td>
+            <td>[Your High School Name]</td>
+            <td>[2021]</td>
+            <td>[92%]</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Social & Extracurricular Activities -->
+    <section id="social">
+      <h2>Social & Community Activities</h2>
+      <ul class="activities">
+        <li>
+          <strong>NSS (National Service Scheme) Volunteer — [Year]</strong>
+          Participated in rural cleanliness drives, tree plantation campaigns, and digital literacy workshops for local school students.
+        </li>
+        <li>
+          <strong>Blood Donation & Health Camp Coordinator — [Year]</strong>
+          Organized an annual campus blood donation camp in collaboration with local hospitals, assisting over 120 donors.
+        </li>
+        <li>
+          <strong>Environmental Awareness & Lake Cleanup Drive — [Year]</strong>
+          Volunteered with local NGOs for weekend waste-segregation awareness and urban lake restoration initiatives.
+        </li>
+        <li>
+          <strong>Peer Mentorship & Coding Club — [Year]</strong>
+          Conducted free introductory programming sessions for first-year students.
+        </li>
+      </ul>
+    </section>
+
+    <!-- Technical & Soft Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="skill-tag">HTML5 & CSS3</span>
+        <span class="skill-tag">MS Excel & Data Analysis</span>
+        <span class="skill-tag">Python / C Programming</span>
+        <span class="skill-tag">Database Management (SQL)</span>
+        <span class="skill-tag">Public Speaking</span>
+        <span class="skill-tag">Team Leadership</span>
+      </div>
+    </section>
+
+    <!-- Contact & Declaration -->
+    <section id="contact">
+      <h2>Contact Details</h2>
+      <table>
+        <tr><th>Email</th><td>[your.email@example.com]</td></tr>
+        <tr><th>Phone</th><td>[+91 98765 43210]</td></tr>
+        <tr><th>LinkedIn / GitHub</th><td>[linkedin.com/in/yourprofile | github.com/yourusername]</td></tr>
+      </table>
+      <p style="margin-top: 1.25rem; font-size: 0.92rem; color: var(--muted);">
+        <strong>Declaration:</strong> I hereby declare that the information furnished above is true and correct to the best of my knowledge and belief.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 [Your Full Name]. Hosted on GitHub Pages.
+  </footer>
+
+</body>
+</html>
